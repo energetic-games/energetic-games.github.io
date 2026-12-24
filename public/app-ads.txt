@@ -1,0 +1,12 @@
+# app-ads.txt for EnergeticGames
+# Host this file at the root of your developer website: https://energetic-games.github.io/app-ads.txt
+#
+# Paste your authorized seller lines below from:
+#   1. Unity LevelPlay Dashboard -> Account -> app-ads.txt
+#   2. Unity Ads Dashboard -> Organization Settings -> app-ads.txt
+#
+# Example format (replace placeholders with your exact dashboard lines):
+# unity.com, <YOUR_UNITY_ORG_ID>, DIRECT, 96cabb5fbdde37a7
+# ironsrc.com, <YOUR_IRONSOURCE_PUBLISHER_ID>, DIRECT, 6c26149a68b2d52c
+#
+# Note: Only keep uncommented lines provided directly by your active ad dashboards.
