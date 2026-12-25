@@ -96,6 +96,14 @@ export function Footer() {
               </li>
               <li>
                 <Link
+                  href="/terms/"
+                  className="text-sm text-slate-400 transition hover:text-white"
+                >
+                  Terms of Service
+                </Link>
+              </li>
+              <li>
+                <Link
                   href={deleteAccountHref}
                   className="text-sm text-slate-400 transition hover:text-white"
                 >
@@ -147,14 +155,6 @@ export function Footer() {
                   className="text-sm text-slate-400 transition hover:text-white"
                 >
                   {STUDIO.email}
-                </a>
-              </li>
-              <li>
-                <a
-                  href="/app-ads.txt"
-                  className="text-sm text-slate-500 transition hover:text-slate-300"
-                >
-                  app-ads.txt
                 </a>
               </li>
             </ul>
