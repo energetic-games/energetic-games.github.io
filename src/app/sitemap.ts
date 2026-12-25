@@ -20,6 +20,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.6,
     },
     {
+      url: `${STUDIO.siteUrl}/terms/`,
+      lastModified,
+      changeFrequency: "monthly",
+      priority: 0.5,
+    },
+    {
       url: `${STUDIO.siteUrl}/delete-account/`,
       lastModified,
       changeFrequency: "monthly",
