@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://energetic-games.github.io/sitemap.xml
