@@ -69,6 +69,9 @@ export const metadata: Metadata = {
     description: STUDIO.tagline,
     images: ["/images/games/tech-factory/cover.jpeg"],
   },
+  verification: {
+    google: "a6TbOrhj06j4brkrvOwMnGJ9R7_ZC9AUxBDHgi7mNQU",
+  },
 };
 
 function serializeJsonLd(data: unknown): string {
