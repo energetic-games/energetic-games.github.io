@@ -113,9 +113,10 @@ export const GAMES: GameEntry[] = [
     genre: "Arcade Idle · Tycoon Simulation",
     category: "Simulation",
     status: "featured",
-    comingSoon: true,
+    comingSoon: false,
     // Paste the live Play Store listing URL once published to activate the Download button automatically.
-    playStoreUrl: "",
+    playStoreUrl:
+      "https://play.google.com/store/apps/details?id=com.energeticgames.techfactory",
     accent: {
       primary: "#06B6D4",
       secondary: "#F59E0B",
@@ -228,7 +229,8 @@ export const GAMES: GameEntry[] = [
       effectiveDate: "December 25, 2026",
     },
     seo: {
-      title: "Tech Factory: Idle Tycoon — 3D Factory Simulation Game for Android",
+      title:
+        "Tech Factory: Idle Tycoon — 3D Factory Simulation Game for Android",
       description:
         "Build PC components, smart gadgets, drones & robots in Tech Factory: Idle Tycoon. Upgrade machines, automate assembly lines, and sync progress with Unity Cloud Save.",
       keywords: [
@@ -284,17 +286,20 @@ export const GAMES: GameEntry[] = [
         {
           src: "/images/games/image-puzzle/hero.jpg",
           alt: "Image Puzzle glowing violet and pink sliding tile mosaic",
-          caption: "Classic sliding tile mechanics with vibrant visual clarity.",
+          caption:
+            "Classic sliding tile mechanics with vibrant visual clarity.",
         },
         {
           src: "/images/games/image-puzzle/feature-1.jpg",
           alt: "4x4 sliding picture grid showing a vivid mountain aurora landscape",
-          caption: "Scale up from approachable 3×3 boards to demanding 5×5 grids.",
+          caption:
+            "Scale up from approachable 3×3 boards to demanding 5×5 grids.",
         },
         {
           src: "/images/games/image-puzzle/feature-2.jpg",
           alt: "Colorful photographic mosaic puzzle tiles with smooth glow",
-          caption: "50 built-in riddles plus instant custom gallery photo imports.",
+          caption:
+            "50 built-in riddles plus instant custom gallery photo imports.",
         },
       ],
     },
@@ -423,17 +428,20 @@ export const GAMES: GameEntry[] = [
         {
           src: "/images/games/multi-math/hero.jpg",
           alt: "Multi Math glowing emerald and teal geometric math artwork",
-          caption: "Clean, high-contrast visual energy built for focused mental math.",
+          caption:
+            "Clean, high-contrast visual energy built for focused mental math.",
         },
         {
           src: "/images/games/multi-math/feature-1.jpg",
           alt: "Futuristic speed-quiz timer rings and arithmetic prisms",
-          caption: "Timed quiz rounds engineered to boost rapid calculation accuracy.",
+          caption:
+            "Timed quiz rounds engineered to boost rapid calculation accuracy.",
         },
         {
           src: "/images/games/multi-math/feature-2.jpg",
           alt: "Crystalline teal geometric brain-training prism",
-          caption: "Quick daily brain-training sessions suited for all age groups.",
+          caption:
+            "Quick daily brain-training sessions suited for all age groups.",
         },
       ],
     },
@@ -556,7 +564,8 @@ export const GAMES: GameEntry[] = [
         {
           src: "/images/games/eleven-plus/hero.jpg",
           alt: "Eleven Plus glowing orange plus and rose minus neon arcade blocks",
-          caption: "Snap positive and negative signs together with arcade speed.",
+          caption:
+            "Snap positive and negative signs together with arcade speed.",
         },
         {
           src: "/images/games/eleven-plus/feature-1.jpg",
@@ -566,7 +575,8 @@ export const GAMES: GameEntry[] = [
         {
           src: "/images/games/eleven-plus/feature-2.jpg",
           alt: "Warm orange and rose neon streak rings accelerating into horizon",
-          caption: "Chain quick decisions for blazing high-score multiplier streaks.",
+          caption:
+            "Chain quick decisions for blazing high-score multiplier streaks.",
         },
       ],
     },
@@ -686,9 +696,7 @@ export function getPrivacySummaryBadges(game: GameEntry): string[] {
 
   if (game.sdk.adProvider !== "None") {
     badges.push(
-      game.sdk.adProvider === "Unity LevelPlay"
-        ? "LevelPlay Ads"
-        : "Unity Ads"
+      game.sdk.adProvider === "Unity LevelPlay" ? "LevelPlay Ads" : "Unity Ads",
     );
   } else {
     badges.push("No Ad SDK");
